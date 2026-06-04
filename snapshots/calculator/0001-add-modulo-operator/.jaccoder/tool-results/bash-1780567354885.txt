@@ -1,0 +1,666 @@
+STDERR:
+EEEEEEEEEE
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_compute_add)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 6, in test_compute_add
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_compute_subtract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 14, in test_compute_subtract
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_compute_multiply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 21, in test_compute_multiply
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_compute_divide)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 28, in test_compute_divide
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_compute_reports_error_on_division_by_zero_instead_of_raising)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 39, in test_compute_reports_error_on_division_by_zero_instead_of_raising
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_compute_reports_error_on_unknown_operator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 46, in test_compute_reports_error_on_unknown_operator
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_errored_compute_is_not_persisted_to_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 53, in test_errored_compute_is_not_persisted_to_history
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_history_is_empty_for_a_fresh_root)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 65, in test_history_is_empty_for_a_fresh_root
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_history_records_successful_computes_in_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 71, in test_history_records_successful_computes_in_order
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+======================================================================
+ERROR: unittest.case.FunctionTestCase (test_clear_history_empties_history_and_reports_the_count_deleted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 746, in test_deco
+    """
+        
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/tests/baseline.jac", line 81, in test_clear_history_empties_history_and_reports_the_count_deleted
+    root spawn ClearHistory();
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 367, in spawn
+    (func, cls) = jac_import("mymod", "/path", items={"myfunc": None,
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 323, in spawn_call
+    static def reset_graph(root: (Root | None) = None) -> int;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 205, in osp_spawn
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 164, in _visit_recursive
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel.jac", line 131, in run_typed
+    scope = _current_scope();
+            ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/osp_kernel_sv.jac", line 131, in call
+  File "/tmp/snapshots_calculator/0001-add-modulo-operator/server/compute.sv.jac", line 89, in collect
+    visit [-->];
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 844, in refs
+    'type': 'str' | 'int' | 'float' | 'bool' | 'list' |
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 1873, in proxy
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 92, in __call__
+    _name2plugin: dict[(str, object)] by postinit,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/plugin.jac", line 87, in _call_impl
+    class HookRelay {}
+                   ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/runtime.jac", line 261, in edges_to_nodes
+    }
+      
+  File "/opt/hostedtoolcache/Python/3.12.13/x64/lib/python3.12/site-packages/jaclang/jac0core/archetype.jac", line 114, in __getattr__
+    obj NodeAnchor(Anchor) {
+                    ^^^^^^^^^
+ValueError: EdgeAnchor [82eef61e-25b6-46fd-b7ab-2afdb5403c68] is not a validreference!
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.022s
+
+FAILED (errors=10)
